@@ -1,0 +1,17 @@
+[
+  {
+    "name": "weight",
+    "type": "numeric",
+    "hex": "000500010000000c04d2162e23340d801ed2"
+  },
+  {
+    "name": "tags",
+    "type": "text[]",
+    "hex": "00000001000000010000001900000003000000010000000178ffffffff00000000"
+  },
+  {
+    "name": "sample",
+    "type": "timestamptz",
+    "hex": "00000000055d4a80"
+  }
+]
